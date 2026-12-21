@@ -17,13 +17,16 @@ Aplicación de escritorio multiplataforma para analizar plantillas de **Football
 ## Capturas de pantalla
 
 ### Pantalla de inicio y guía integrada
-<img width="826" height="548" alt="AnalizadorPlantillaMenu" src="https://github.com/user-attachments/assets/932d0dc8-17b5-461a-bd49-9863a751dec2" />
+<img width="826" height="554" alt="image" src="https://github.com/user-attachments/assets/7ebdccc6-7fa5-49f8-a504-d7bb5a9a88fa" />
+
 
 ### Vista de Plantilla
-<img width="826" height="554" alt="AnalizadorPlantilla" src="https://github.com/user-attachments/assets/2235f415-b9c5-4928-ba61-76e8040f8306" />
+<img width="826" height="554" alt="image" src="https://github.com/user-attachments/assets/0e377552-a94d-455b-b175-3af1de469385" />
+
 
 ### Vista de Diagnóstico y Alertas
-<img width="826" height="554" alt="AnalizadorPlantillaDiagnostico" src="https://github.com/user-attachments/assets/8cd6a8c4-6071-4631-866c-ddc02083566e" />
+<img width="826" height="554" alt="image" src="https://github.com/user-attachments/assets/09dc7c30-ad12-45a3-aba2-a97be3e8c2b1" />
+
 
 ---
 
@@ -33,9 +36,9 @@ Descarga la última versión desde la sección de [Releases](https://github.com/
 
 | Sistema operativo | Archivo | Notas |
 | :--- | :--- | :--- |
-| **Windows (x64)** | `AnalizadorPlantillasFM-v1.0.0-win-x64.zip` | Descomprimir y ejecutar `AnalizadorPlantillasFM.UI.exe`. |
-| **Linux (x64)** | `AnalizadorPlantillasFM-v1.0.0-linux-x64.zip` | Puede requerir `chmod +x AnalizadorPlantillasFM.UI`. |
-| **macOS (Apple Silicon)** | `AnalizadorPlantillasFM-v1.0.0-osx-arm64.zip` | Puede requerir `chmod +x AnalizadorPlantillasFM.UI`. |
+| **Windows (x64)** | `AnalizadorPlantillasFM-v1.0.1-win-x64.zip` | Descomprimir y ejecutar `AnalizadorPlantillasFM.UI.exe`. |
+| **Linux (x64)** | `AnalizadorPlantillasFM-v1.0.1-linux-x64.zip` | Puede requerir `chmod +x AnalizadorPlantillasFM.UI`. |
+| **macOS (Apple Silicon)** | `AnalizadorPlantillasFM-v1.0.1-osx-arm64.zip` | Puede requerir `chmod +x AnalizadorPlantillasFM.UI`. |
 
 Cada paquete `.zip` incluye la aplicación lista para usar (sin necesidad de instalar .NET) y la vista **`Analizador.fmf`** dentro de la carpeta `Assets`.
 
@@ -69,7 +72,18 @@ Si al descomprimir no se abre con doble clic, abre una terminal dentro de la car
 ```bash
 chmod +x AnalizadorPlantillasFM.UI
 ```
-
+### Linux (Ubuntu / GNOME)
+1. Descomprime el archivo `.zip` en una carpeta fija (por ejemplo, `~/Aplicaciones/AnalizadorPlantillasFM`).
+2. Abre una terminal en esa carpeta y ejecuta:
+   ```bash
+   chmod +x AnalizadorPlantillasFM.UI
+   ./AnalizadorPlantillasFM.UI 
+3. *(Opcional)* **Para tener el icono en el menú y en el Dock de Ubuntu**, ejecuta el script incluido una sola vez:
+   ```bash
+   chmod +x instalar-acceso-directo.sh
+   ./instalar-acceso-directo.sh
+   ```
+   A partir de ese momento podrás abrir la app desde el menú de aplicaciones (tecla Super) con su icono personalizado. Si mueves la carpeta de sitio, vuelve a ejecutar el script.
 ---
 
 ## Créditos y agradecimientos
